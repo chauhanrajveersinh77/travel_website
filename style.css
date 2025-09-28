@@ -1,0 +1,852 @@
+/* Global */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0d0d0d;
+  color: #f0f0f0;
+}
+
+header {
+  background: #111;
+  padding: 1rem;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  color: #ffcc00;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: #f0f0f0;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #ffcc00;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #111, #222);
+}
+
+.hero h2 {
+  font-size: 2rem;
+  color: #ffcc00;
+}
+
+/* Content */
+.content {
+  padding: 40px;
+  text-align: center;
+}
+
+.cards {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.cards li {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  width: 200px;
+  box-shadow: 0 0 10px rgba(255, 204, 0, 0.4);
+}
+
+.cards h3 {
+  color: #ffcc00;
+}
+
+/* Contact Form */
+form {
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: auto;
+  gap: 10px;
+}
+
+input, textarea, button {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+input, textarea {
+  background: #222;
+  color: #fff;
+}
+
+button {
+  background: #ffcc00;
+  color: #111;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #ffaa00;
+}
+
+/* Footer */
+footer {
+  background: #111;
+  text-align: center;
+  padding: 10px;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+/* Hero Section */
+.hero {
+    position: relative;
+    height: 90vh;
+    background: url('images/home-bg.jpg') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  
+  .hero .overlay {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    border-radius: 15px;
+  }
+  
+  .hero h2 {
+    font-size: 2.5rem;
+    color: #ffcc00;
+    margin-bottom: 15px;
+  }
+  
+  .hero p {
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+  }
+  
+  .btn {
+    background: #ffcc00;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    color: #111;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  
+  .btn:hover {
+    background: #ffaa00;
+  }
+  
+  /* Highlights */
+  .highlights {
+    padding: 60px 20px;
+    text-align: center;
+  }
+  
+  .highlights h2 {
+    color: #ffcc00;
+    margin-bottom: 30px;
+  }
+  
+  .cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  .card {
+    background: #1a1a1a;
+    padding: 20px;
+    border-radius: 12px;
+    width: 250px;
+    box-shadow: 0 0 15px rgba(255, 204, 0, 0.3);
+  }
+  
+  .card h3 {
+    color: #ffcc00;
+  }
+/* About Hero */
+.about-hero {
+    background: url('images/about-bg.jpg') no-repeat center center/cover;
+    height: 60vh;
+  }
+  
+  /* About Page Content */
+  .about-content {
+    padding: 60px 40px;
+    text-align: center;
+  }
+  
+  .about-content p {
+    max-width: 800px;
+    margin: 20px auto;
+    line-height: 1.6;
+    font-size: 1.1rem;
+  }
+  
+  .about-images {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+  }
+  
+  .about-images img {
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 204, 0, 0.3);
+  }
+  
+  /* Mission Section */
+  .mission {
+    background: #111;
+    padding: 60px 20px;
+    text-align: center;
+    border-top: 2px solid #ffcc00;
+  }
+  
+  .mission h2 {
+    color: #ffcc00;
+    margin-bottom: 20px;
+  }
+/* Destinations Hero */
+.destinations-hero {
+    background: url('images/destinations-bg.jpg') no-repeat center center/cover;
+    height: 60vh;
+  }
+  
+  /* Destination Cards */
+  .destinations {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 60px 20px;
+    flex-wrap: wrap;
+  }
+  
+  .dest-card {
+    background: #1a1a1a;
+    border-radius: 15px;
+    overflow: hidden;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(255, 204, 0, 0.3);
+    transition: transform 0.3s ease;
+  }
+  
+  .dest-card:hover {
+    transform: scale(1.05);
+  }
+  
+  .dest-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+  
+  .dest-card h3 {
+    color: #ffcc00;
+    margin: 15px 0 10px;
+  }
+  
+  /* Contact Hero */
+  .contact-hero {
+    background: url('images/contact-header.jpg') no-repeat center center/cover;
+    height: 50vh;
+  }
+  
+  /* Contact Section */
+  .contact-section {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 20px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  
+  .contact-section form {
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 15px;
+    width: 320px;
+    box-shadow: 0 0 15px rgba(255, 204, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .contact-section input,
+  .contact-section textarea {
+    background: #222;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    color: #fff;
+  }
+  
+  .contact-section button {
+    background: #ffcc00;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .contact-section button:hover {
+    background: #ffaa00;
+  }
+  
+  .contact-image img {
+    width: 350px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 204, 0, 0.3);
+  }
+/* Global */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f8ff; /* light blue background */
+    color: #00334d; /* dark teal text */
+  }
+  header {
+    background: #e6f4ff;
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 2px solid #66b3ff;
+  }
+  header h1 {
+    color: #0066cc;
+    margin: 0;
+  }
+  nav a {
+    color: #004c80;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+  }
+  nav a.active, nav a:hover {
+    color: #0099ff;
+    border-bottom: 2px solid #0099ff;
+    padding-bottom: 3px;
+  }
+  .hero {
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  .overlay {
+    background: rgba(255, 255, 255, 0.7);
+    padding: 40px;
+    border-radius: 15px;
+  }
+  .overlay h2 {
+    color: #0059b3;
+    font-size: 2.5re
+/* Global */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f8ff; /* light blue background */
+    color: #00334d; /* fallback body text */
+  }
+  header {
+    background: linear-gradient(to right, #0099ff, #66ccff);
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 2px solid #007acc;
+  }
+  header h1 {
+    color: #ffffff;
+    margin: 0;
+  }
+  nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+  }
+  nav a.active, nav a:hover {
+    color: #ffff99;
+    border-bottom: 2px solid #ffff99;
+    padding-bottom: 3px;
+  }
+  .hero {
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+  }
+  .overlay {
+    background: rgba(0, 51, 102, 0.6); /* deep blue overlay */
+    padding: 40px;
+    border-radius: 15px;
+  }
+  .overlay h2 {
+    color: #ffffff;
+    font-size: 2.5rem;
+    text-shadow: 0 0 10px rgba(0,0,0,0.5);
+  }
+  .overlay p {
+    color: #e6f7ff;
+    font-size:
+/* Global */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f8ff; /* light blue background */
+    color: #00334d; /* fallback body text */
+  }
+  header {
+    background: linear-gradient(to right, #0099ff, #66ccff);
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 2px solid #007acc;
+  }
+  header h1 {
+    color: #ffffff;
+    margin: 0;
+  }
+  nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+  }
+  nav a.active, nav a:hover {
+    color: #ffff99;
+    border-bottom: 2px solid #ffff99;
+    padding-bottom: 3px;
+  }
+  .hero {
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+  }
+  .overlay {
+    background: rgba(0, 51, 102, 0.6); /* deep blue overlay */
+    padding: 40px;
+    border-radius: 15px;
+  }
+  .overlay h2 {
+    color: #ffffff;
+    font-size: 2.5rem;
+    text-shadow: 0 0 10px rgba(0,0,0,0.5);
+  }
+  .overlay p {
+    color: #e6f7ff;
+    font-size: 1.2rem;
+  }
+  .btn {
+    display: inline-block;
+    background: #00aaff;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 15px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  .btn:hover {
+    background: #007acc;
+  }
+  footer {
+    background: #0099ff;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9rem;
+    margin-top: 40px;
+    color: white;
+    border-top: 2px solid #66ccff;
+  }
+  
+  /* Home Page */
+  .home-page .hero {
+    border-bottom: 4px solid #00aaff;
+  }
+  .highlight {
+    padding: 40px;
+    text-align: center;
+    background: #e6f4ff;
+    border-radius: 10px;
+    margin: 20px auto;
+    max-width: 800px;
+    color: #003366;
+  }
+  .highlight h2 {
+    color: #0059b3;
+  }
+  
+  /* About Page */
+  .about-page .about-content {
+    padding: 40px;
+    text-align: center;
+    color: #00334d;
+  }
+  .about-images {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+  .about-images img {
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,170,255,0.3);
+  }
+  
+  /* Destinations Page */
+  .dest-page .destinations {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 40px;
+  }
+  .dest-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,153,255,0.2);
+    transition: transform .3s;
+  }
+  .dest-card:hover {
+    transform: scale(1.05);
+  }
+  .dest-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+  .dest-card h3 {
+    color: #007acc;
+    margin: 15px 0 5px;
+  }
+  .dest-card p {
+    color: #004466;
+  }
+/* Global */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f8ff; /* light blue background */
+    color: #00334d; /* fallback body text */
+  }
+  header {
+    background: linear-gradient(to right, #0099ff, #66ccff);
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 2px solid #007acc;
+  }
+  header h1 {
+    color: #ffffff;
+    margin: 0;
+  }
+  nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+  }
+  nav a.active, nav a:hover {
+    color: #ffff99;
+    border-bottom: 2px solid #ffff99;
+    padding-bottom: 3px;
+  }
+  .hero {
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+  }
+  .overlay {
+    background: rgba(0, 51, 102, 0.6); /* deep blue overlay */
+    padding: 40px;
+    border-radius: 15px;
+  }
+  .overlay h2 {
+    color: #ffffff;
+    font-size: 2.5rem;
+    text-shadow: 0 0 10px rgba(0,0,0,0.5);
+  }
+  .overlay p {
+    color: #e6f7ff;
+    font-size: 1.2rem;
+  }
+  .btn {
+    display: inline-block;
+    background: #00aaff;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 15px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  .btn:hover {
+    background: #007acc;
+  }
+  footer {
+    background: #0099ff;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9rem;
+    margin-top: 40px;
+    color: white;
+    border-top: 2px solid #66ccff;
+  }
+  
+  /* Home Page */
+  .home-page .hero {
+    border-bottom: 4px solid #00aaff;
+  }
+  .highlight {
+    padding: 40px;
+    text-align: center;
+    background: #e6f4ff;
+    border-radius: 10px;
+    margin: 20px auto;
+    max-width: 800px;
+    color: #003366;
+  }
+  .highlight h2 {
+    color: #0059b3;
+  }
+  
+  /* About Page */
+  .about-page .about-content {
+    padding: 40px;
+    text-align: center;
+    color: #00334d;
+  }
+  .about-images {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+  .about-images img {
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,170,255,0.3);
+  }
+  
+  /* Destinations Page */
+  .dest-page .destinations {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 40px;
+  }
+  .dest-card {
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,153,255,0.2);
+    transition: transform .3s;
+  }
+  .dest-card:hover {
+    transform: scale(1.05);
+  }
+  .dest-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+  .dest-card h3 {
+    color: #007acc;
+    margin: 15px 0 5px;
+  }
+  .dest-card p {
+    color: #004466;
+  }
+
+  /* Global */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f8ff; /* light blue background */
+    color: #e6e6e6; /* silver body text */
+  }
+  header {
+    background: linear-gradient(to right, #0099ff, #66ccff);
+    padding: 1rem;
+    text-align: center;
+    border-bottom: 2px solid #007acc;
+  }
+  header h1 {
+    color: #d4af37; /* golden heading */
+    margin: 0;
+  }
+  nav a {
+    color: #e6e6e6; /* silver links */
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+  }
+  nav a.active, nav a:hover {
+    color: #d4af37; /* gold hover */
+    border-bottom: 2px solid #d4af37;
+    padding-bottom: 3px;
+  }
+  .hero {
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #ffffff;
+  }
+  .overlay {
+    background: rgba(0, 51, 102, 0.6);
+    padding: 40px;
+    border-radius: 15px;
+  }
+  .overlay h2 {
+    color: #d4af37; /* gold headings */
+    font-size: 2.5rem;
+    text-shadow: 0 0 10px rgba(0,0,0,0.5);
+  }
+  .overlay p {
+    color: #e6e6e6; /* silver text */
+    font-size: 1.2rem;
+  }
+  .btn {
+    display: inline-block;
+    background: #d4af37; /* gold button */
+    color: #111;
+    padding: 12px 25px;
+    margin-top: 15px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+  .btn:hover {
+    background: #b08d2f; /* darker gold */
+  }
+  footer {
+    background: #0099ff;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9rem;
+    margin-top: 40px;
+    color: #e6e6e6; /* silver footer text */
+    border-top: 2px solid #66ccff;
+  }
+  
+  /* Home Page */
+  .home-page .hero {
+    border-bottom: 4px solid #d4af37;
+  }
+  .highlight {
+    padding: 40px;
+    text-align: center;
+    background: #e6f4ff;
+    border-radius: 10px;
+    margin: 20px auto;
+    max-width: 800px;
+    color: #e6e6e6;
+  }
+  .highlight h2 {
+    color: #d4af37;
+  }
+  
+  /* About Page */
+  .about-page .about-content {
+    padding: 40px;
+    text-align: center;
+    color: #e6e6e6;
+  }
+  .about-images {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+  .about-images img {
+    width: 300px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(212,175,55,0.3); /* golden glow */
+  }
+  
+  /* Destinations Page */
+  .dest-page .destinations {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 40px;
+  }
+  .dest-card {
+    background: #1a1a1a; /* darker card background for contrast */
+    border-radius: 12px;
+    overflow: hidden;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(212,175,55,0.3); /* golden glow */
+    transition: transform .3s;
+    color: #e6e6e6;
+  }
+  .dest-card:hover {
+    transform: scale(1.05);
+  }
+  .dest-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+  .dest-card h3 {
+    color: #d4af37;
+    margin: 15px 0 5px;
+  }
+  .dest-card p {
+    color: #e6e6e6;
+  }
+  
